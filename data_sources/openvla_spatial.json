@@ -1,0 +1,178 @@
+{
+  "repo_id": "openvla/modified_libero_rlds",
+  "revision": "6ce6aaaaabdbe590b1eef5cd29c0d33f14a08551",
+  "suite": "libero_spatial",
+  "primary_source": "https://huggingface.co/datasets/openvla/modified_libero_rlds",
+  "files": [
+    {
+      "oid": "bcb0f88588084c51e1a6d68bca3e3791030fa8fc",
+      "size": 930,
+      "path": "libero_spatial_no_noops/1.0.0/dataset_info.json"
+    },
+    {
+      "oid": "a5c8abcf90cb16a51b2e7900f4bdbdafa0566816",
+      "size": 9195,
+      "path": "libero_spatial_no_noops/1.0.0/features.json"
+    },
+    {
+      "oid": "620519c7bf5e0e21888f3d8d54ad498c039db35c",
+      "size": 118202941,
+      "lfs": {
+        "oid": "6d6360559a4b71df3bcabd9b55a75451f04375449ca5267616cbc1c21528eac5",
+        "size": 118202941,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00000-of-00016"
+    },
+    {
+      "oid": "837b254895b0999e545167ae0241a69bd6e43890",
+      "size": 117638784,
+      "lfs": {
+        "oid": "9b0c706e9796304dbc40be5f0ccf6a407a471cd3aecbecfc3baab2af26a2a631",
+        "size": 117638784,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00001-of-00016"
+    },
+    {
+      "oid": "02ae5dc3d0a21c429217604c055a23157fac67c6",
+      "size": 124105247,
+      "lfs": {
+        "oid": "e2be727ff29840040cecbce68ee17d7118129cc64d58c2a60ea38967a7482456",
+        "size": 124105247,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00002-of-00016"
+    },
+    {
+      "oid": "dbd4ab8dfe5a0f27e205304c593f25d9fcec174e",
+      "size": 114001484,
+      "lfs": {
+        "oid": "ca5c55cef57390f3e3c8a4ef0cbfe8b155b9f7e5a8b37c993f676faecbe25a3a",
+        "size": 114001484,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00003-of-00016"
+    },
+    {
+      "oid": "0933aef4deb4b241a8030326ed81316bd2948771",
+      "size": 123511634,
+      "lfs": {
+        "oid": "c29887f8cee8d761439ec865884b8ba1877a3c3d2d886f1f0e802b93b863f268",
+        "size": 123511634,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00004-of-00016"
+    },
+    {
+      "oid": "31c89202ad20fd1cdbc68b37e159200facb09fa3",
+      "size": 119156456,
+      "lfs": {
+        "oid": "58dddf6a314a3c2fa6db405bf185313f0984f1778db84bcc9799279fbf5cca26",
+        "size": 119156456,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00005-of-00016"
+    },
+    {
+      "oid": "cc5ec4021f2299334f78ef431575ac874fea6b99",
+      "size": 125554213,
+      "lfs": {
+        "oid": "2dfaef9cfc3786ca2b99124f220bb883c654e173fd77a1da2d77d6ae50a16373",
+        "size": 125554213,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00006-of-00016"
+    },
+    {
+      "oid": "91644089d2b2df8ef6abf23f07dd342f29ef528f",
+      "size": 116016812,
+      "lfs": {
+        "oid": "e86de6f6a090f7abe323debf91a04f6e19e4b22a8fe87ca40a244b4f3304fd28",
+        "size": 116016812,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00007-of-00016"
+    },
+    {
+      "oid": "288a69a278a1baac0a48f41dd52d752a6f72a7b6",
+      "size": 115049321,
+      "lfs": {
+        "oid": "7d787a79b404b65b8cd213e004359908c2a00473531992abec7d580efce6d722",
+        "size": 115049321,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00008-of-00016"
+    },
+    {
+      "oid": "186ba35d26c207ff12d55856561a2fbf5283e74f",
+      "size": 123912982,
+      "lfs": {
+        "oid": "917d05bb4c3f9938b75e08c7344e2282f72d1be97a6b20ea9938dc25ef573612",
+        "size": 123912982,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00009-of-00016"
+    },
+    {
+      "oid": "9aecaac9c363821ec32093eff6a2f0d553cbdb3d",
+      "size": 125254897,
+      "lfs": {
+        "oid": "ffa2df4872379462dcbb76e79fb79eb14770530ccfdad0ba2f676f80ed583cff",
+        "size": 125254897,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00010-of-00016"
+    },
+    {
+      "oid": "4130d62609f1758b9e085305a881d7b077afb9f4",
+      "size": 115996912,
+      "lfs": {
+        "oid": "561b132619aa8980d125ee4bac6543e1ad3f1fee4bfe9b2a81877bcb2dab829a",
+        "size": 115996912,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00011-of-00016"
+    },
+    {
+      "oid": "2e4eda51144c6546cec909077fd661c65da73909",
+      "size": 120268059,
+      "lfs": {
+        "oid": "d7bf2ea3e7f42a4b942d1661fad0160745062627cedb9f7e94f06c809e2fb3af",
+        "size": 120268059,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00012-of-00016"
+    },
+    {
+      "oid": "9887deb784de1fb08377e076c07add7fd2b905d5",
+      "size": 119776671,
+      "lfs": {
+        "oid": "ba8aafffa7d4bd741f21b1fca95ebf952b201f2b8440a8e140fab00dd82494b0",
+        "size": 119776671,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00013-of-00016"
+    },
+    {
+      "oid": "af20492d9f8acb2d713af6369c6506ea40b21a6c",
+      "size": 116903288,
+      "lfs": {
+        "oid": "6c432441521c78f87ce61e5886faa563b48869410c3d38d82b21f0de8e1a98b2",
+        "size": 116903288,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00014-of-00016"
+    },
+    {
+      "oid": "62124b1183670080ae04440ccc5595837cc34be1",
+      "size": 119276849,
+      "lfs": {
+        "oid": "d58bd00542030bf10bafe262d7e294b36f8347f70a783d83bce14ef6375b953c",
+        "size": 119276849,
+        "pointerSize": 134
+      },
+      "path": "libero_spatial_no_noops/1.0.0/libero_spatial-train.tfrecord-00015-of-00016"
+    }
+  ]
+}

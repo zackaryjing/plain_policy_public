@@ -1,0 +1,178 @@
+{
+  "repo_id": "openvla/modified_libero_rlds",
+  "revision": "6ce6aaaaabdbe590b1eef5cd29c0d33f14a08551",
+  "suite": "libero_goal",
+  "primary_source": "https://huggingface.co/datasets/openvla/modified_libero_rlds",
+  "files": [
+    {
+      "oid": "8615daa4270f9a0b60aacd1f479fb54139d27da4",
+      "size": 921,
+      "path": "libero_goal_no_noops/1.0.0/dataset_info.json"
+    },
+    {
+      "oid": "a5c8abcf90cb16a51b2e7900f4bdbdafa0566816",
+      "size": 9195,
+      "path": "libero_goal_no_noops/1.0.0/features.json"
+    },
+    {
+      "oid": "017a36dac0f5fed179eb0f0b7b016f96dcc31d02",
+      "size": 115263729,
+      "lfs": {
+        "oid": "94ea50156819fe355e5ad821e86ef1b0314543afed22a0148159a5db29c8767f",
+        "size": 115263729,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00000-of-00016"
+    },
+    {
+      "oid": "70558b3ea794a4ab3b4d67c5b7edc88fefe5fac2",
+      "size": 122314346,
+      "lfs": {
+        "oid": "1bb209f8d5d77a95f0f510082783a899146413fb0f4ddab98bc5e2f70788bd2e",
+        "size": 122314346,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00001-of-00016"
+    },
+    {
+      "oid": "8b1fa2ce2d79b4a24dd8243653df42f189838803",
+      "size": 111161094,
+      "lfs": {
+        "oid": "ffa8312c784d21a2153368af117111160b2284dc5516f106c10302d33e649372",
+        "size": 111161094,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00002-of-00016"
+    },
+    {
+      "oid": "271eeb269ffe05c7f6fa43ce95dbb3eafe74b36d",
+      "size": 118915967,
+      "lfs": {
+        "oid": "b9aa699ed4816392385887c1480491a046cf8138e72f77f60eb8b74573179cd5",
+        "size": 118915967,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00003-of-00016"
+    },
+    {
+      "oid": "09a1bee6d2d76b4f1b82734968c9bcf8bec26120",
+      "size": 111770716,
+      "lfs": {
+        "oid": "f6b81eb1bebc367af3296fc00347c3e7baaf93f2317fefcd18099c4de31513ec",
+        "size": 111770716,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00004-of-00016"
+    },
+    {
+      "oid": "ee8718e35a9312860f6b35aa62a50105053ad9a6",
+      "size": 116700744,
+      "lfs": {
+        "oid": "c2895f15b5b213ef6a470c217b673bd07fbd9c133294c06f9cfd9abf3143c17f",
+        "size": 116700744,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00005-of-00016"
+    },
+    {
+      "oid": "ab3e31924195596826f0a30af674f6892a9f91e4",
+      "size": 109424723,
+      "lfs": {
+        "oid": "ebc1edaeeaa0bee2920b9ee56b1b42714e60644b1598b806bd48b1cf5e65de9c",
+        "size": 109424723,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00006-of-00016"
+    },
+    {
+      "oid": "29656fa20caff69dc3cd27fd0c42668bed2a84c4",
+      "size": 120320649,
+      "lfs": {
+        "oid": "2b3f5728d7384517898a750ff708dbd9083bf00246b83b6eb4b3fd94e77e01b7",
+        "size": 120320649,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00007-of-00016"
+    },
+    {
+      "oid": "5dea20971478c5935fbb24fb0ab1da456cc5f00a",
+      "size": 106387822,
+      "lfs": {
+        "oid": "479dc1e3ff5430005cfe967f81e35762119eba6b20b0e5fe439aacfb0ef904c4",
+        "size": 106387822,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00008-of-00016"
+    },
+    {
+      "oid": "ebfa80dcf5ee6df09bdc6f0742851e40121ba742",
+      "size": 131705068,
+      "lfs": {
+        "oid": "27bf26e815c83654633f9201a59c76bd16d79584ffd68bb161ffad6500d01601",
+        "size": 131705068,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00009-of-00016"
+    },
+    {
+      "oid": "5fad717bfa2eadc26b98186e2aac87dccdb31dbd",
+      "size": 112917050,
+      "lfs": {
+        "oid": "ae12850fa7a6da575c05a964633154adb02bd3e51e9cd2c0bcee587ada0b3c84",
+        "size": 112917050,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00010-of-00016"
+    },
+    {
+      "oid": "6eef60db564de027f3862315f5bb70ab1c67e1f4",
+      "size": 117498952,
+      "lfs": {
+        "oid": "e3d9595b066bc0474c6904ce5092e86d669e2d0babf4b74d2180dce5bb7547e1",
+        "size": 117498952,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00011-of-00016"
+    },
+    {
+      "oid": "d8a4f4d3bc4a2757de2d3d53e13b6a4e1dfa71e1",
+      "size": 114167252,
+      "lfs": {
+        "oid": "337753daa622ec0c85b435f2bd87f2660fe7ea5b7801b0f795e728cd194fc86a",
+        "size": 114167252,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00012-of-00016"
+    },
+    {
+      "oid": "01e82393488b347bf49c45973fbfcd09144af8c6",
+      "size": 112179478,
+      "lfs": {
+        "oid": "e8880557ec605de0cf9fb4005e563bd95ee6c848fc8e6ebfc43a7934c5feea76",
+        "size": 112179478,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00013-of-00016"
+    },
+    {
+      "oid": "833e2aa59297f50fff1fcffdbbe011dd8218aa4c",
+      "size": 109162581,
+      "lfs": {
+        "oid": "1983d4bcb8085dcc19f4b956f763e0443288fce2485fdc5df942b84dcca6a2e4",
+        "size": 109162581,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00014-of-00016"
+    },
+    {
+      "oid": "03cfa4f887afe4c95d79a5852897a1cfa8fc7f5a",
+      "size": 112008503,
+      "lfs": {
+        "oid": "1f23cf777b20027c533b4c0e6fc9896893a85afe90251fee0dfc588d86a99bb6",
+        "size": 112008503,
+        "pointerSize": 134
+      },
+      "path": "libero_goal_no_noops/1.0.0/libero_goal-train.tfrecord-00015-of-00016"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# CPU-only conversion environment; install separately from requirements-core.txt.
+numpy==1.26.4
+Pillow==11.3.0
+h5py==3.16.0
+tqdm==4.68.3
+tensorflow-cpu==2.15.1
+tensorflow-datasets==4.9.3
+tensorflow-metadata==1.15.0
